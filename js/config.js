@@ -7,7 +7,7 @@
 const CONFIG = {
   proyectos: [
     {
-      nombre: 'N0GYM',
+      nombre: 'n0gym',
       etiqueta: 'v2.0',
       descripcion: 'Mi app de seguimiento de gimnasio: entrenos, rutinas y progreso en un solo lugar. Disponible en la web y como APK para Android.',
       enlaces: [
@@ -23,7 +23,7 @@ const CONFIG = {
     { nombre: 'GitHub',    texto: 'github.com/n0shell',  url: 'https://github.com/n0shell' },
     { nombre: 'Twitch',    texto: 'twitch.tv/n0shell',   url: 'https://www.twitch.tv/n0shell' },
     { nombre: 'YouTube',   texto: '@n0shell-ptp',        url: 'https://www.youtube.com/@n0shell-ptp' },
-    { nombre: 'Instagram', texto: 'N0.shell.',           url: 'https://www.instagram.com/n0.shell./' }   /* comprueba que esta URL es la de tu perfil */
+    { nombre: 'Instagram', texto: 'n0.shell.',           url: 'https://www.instagram.com/n0.shell/' }   /* comprueba que esta URL es la de tu perfil */
   ],
 
   contacto: {
