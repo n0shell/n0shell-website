@@ -15,6 +15,14 @@ const CONFIG = {
         { texto: 'Repo de Git',            detalle: 'github.com/n0shell/n0gym', url: 'https://github.com/n0shell/n0gym',                   tipo: '' },
         { texto: 'Release del APK (v2.0)', detalle: 'descarga para Android',    url: 'https://github.com/n0shell/n0gym/releases/tag/2.0',  tipo: 'apk' }
       ]
+    },
+    {
+      nombre: 'n0ker',
+      etiqueta: 'v1.0',
+      descripcion: 'Póker Texas Hold\'em multijugador en tiempo real: crea una sala privada, comparte el código y juega con tus amigos desde el ordenador o el móvil. Sin registro.',
+      enlaces: [
+        { texto: 'Jugar', detalle: 'n0ker.n0shell.es', url: 'https://n0ker.n0shell.es/', tipo: 'main' }
+      ]
     }
     /* , { nombre: 'Otro proyecto', etiqueta: 'etiqueta', descripcion: '...', enlaces: [ { texto: 'Web', detalle: 'ejemplo.com', url: 'https://ejemplo.com', tipo: 'main' } ] } */
   ],
