@@ -12,14 +12,16 @@
   /* Enlaces http(s) se abren en pestaña nueva */
   const ext = url => /^https?:/.test(url) ? { target: '_blank', rel: 'noopener noreferrer' } : {};
 
-  const $proy = document.getElementById('lista-proyectos');
-  CONFIG.proyectos.forEach(p => $proy.append(
+  /* Tarjeta de proyecto o juego */
+  const card = p =>
     h('article', 'panel card project', {}, [
       h('div', '', {}, [h('span', 'tag', {}, [p.etiqueta || '']), h('h3', '', {}, [p.nombre]), h('p', '', {}, [p.descripcion || ''])]),
       h('div', 'links', {}, p.enlaces.map(l =>
         h('a', ('link ' + (l.tipo || '')).trim(), { href: l.url, ...ext(l.url) },
           [h('span', '', {}, [l.texto, l.detalle ? h('small', '', {}, [l.detalle]) : null])])))
-    ])));
+    ]);
+  (CONFIG.proyectos || []).forEach(p => document.getElementById('lista-proyectos').append(card(p)));
+  (CONFIG.juegos || []).forEach(p => document.getElementById('lista-juegos').append(card(p)));
 
   const $redes = document.getElementById('lista-redes');
   CONFIG.redes.forEach(r => $redes.append(
