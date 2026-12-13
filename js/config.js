@@ -40,8 +40,8 @@ const CONFIG = {
         'Gratis y sin registro. Fichas ficticias: no se juega con dinero real ni hay premios.'
       ],
       enlaces: [
-        { texto: 'Jugar', detalle: 'n0ker.n0shell.es', url: 'https://n0ker.n0shell.es/', tipo: 'main' },
-        { texto: 'Guías de juego', detalle: 'reglas y estrategia', url: 'https://n0ker.n0shell.es/guia', tipo: '' }
+        { texto: 'Jugar', detalle: 'n0deck.n0shell.es', url: 'https://n0deck.n0shell.es/', tipo: 'main' },
+        { texto: 'Guías de juego', detalle: 'reglas y estrategia', url: 'https://n0deck.n0shell.es/guia', tipo: '' }
       ]
     }
   ],
@@ -54,7 +54,7 @@ const CONFIG = {
   ],
 
   /* Enlace al aviso legal en el pie. Deja '' para ocultarlo hasta que la página tenga tus datos. */
-  avisoLegal: '',   // 'https://n0ker.n0shell.es/aviso-legal'
+  avisoLegal: '',   // 'https://n0deck.n0shell.es/aviso-legal'
 
   contacto: {
     correo:  'contacto@n0shell.es',
