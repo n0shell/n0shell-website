@@ -205,3 +205,18 @@
     .splash, .splash.is-leaving { transition: opacity .5s ease; transform: none; filter: none; }
     .site { transform: none; transition: opacity .5s ease; }
   }
+
+  /* Lista de características en las tarjetas */
+  .card .detalles { margin: 1.2rem 0 0; padding-left: 1.1rem; max-width: 52ch; color: #e3d4f7; font-size: 1rem; }
+  .card .detalles li { margin-bottom: .45rem; }
+  .card .detalles li::marker { color: #d96bff; }
+  .about { padding: clamp(2rem, 5vw, 4rem); display: grid; gap: 1.1rem; color: #e3d4f7; font-size: clamp(1.05rem, 1.6vw, 1.2rem); }
+  .about p { max-width: 70ch; }
+  footer nav { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+
+  /* Páginas de texto (privacidad) */
+  .legal { margin-block: clamp(1.5rem, 5vw, 4rem); padding: clamp(1.6rem, 5vw, 4rem); max-width: 860px; margin-inline: auto; color: #e3d4f7; }
+  .legal h1 { font-size: clamp(1.9rem, 5vw, 3.2rem); margin: 1rem 0 1.2rem; }
+  .legal h2 { font-size: 1.2rem; margin: 2rem 0 .7rem; }
+  .legal p + p, .legal ul { margin-top: .8rem; }
+  .legal ul { padding-left: 1.2rem; }

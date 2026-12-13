@@ -15,7 +15,8 @@
   /* Tarjeta de proyecto o juego */
   const card = p =>
     h('article', 'panel card project', {}, [
-      h('div', '', {}, [h('span', 'tag', {}, [p.etiqueta || '']), h('h3', '', {}, [p.nombre]), h('p', '', {}, [p.descripcion || ''])]),
+      h('div', '', {}, [h('span', 'tag', {}, [p.etiqueta || '']), h('h3', '', {}, [p.nombre]), h('p', '', {}, [p.descripcion || '']),
+        p.detalles ? h('ul', 'detalles', {}, p.detalles.map(d => h('li', '', {}, [d]))) : null]),
       h('div', 'links', {}, p.enlaces.map(l =>
         h('a', ('link ' + (l.tipo || '')).trim(), { href: l.url, ...ext(l.url) },
           [h('span', '', {}, [l.texto, l.detalle ? h('small', '', {}, [l.detalle]) : null])])))
@@ -26,6 +27,8 @@
   const $redes = document.getElementById('lista-redes');
   CONFIG.redes.forEach(r => $redes.append(
     h('a', 'panel card net', { href: r.url, ...ext(r.url) }, [h('span', 'tag', {}, [r.nombre]), h('strong', '', {}, [r.texto])])));
+
+  if (CONFIG.avisoLegal) document.getElementById('pie').prepend(h('a', '', { href: CONFIG.avisoLegal }, ['Aviso legal']));
 
   const $cont = document.getElementById('contacto-acciones'), c = CONFIG.contacto;
   if (c.correo)  $cont.append(h('a', 'btn', { href: 'mailto:' + c.correo }, [c.correo]));
