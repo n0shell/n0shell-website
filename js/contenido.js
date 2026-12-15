@@ -17,16 +17,16 @@
     h('article', 'panel card project', {}, [
       h('div', '', {}, [h('span', 'tag', {}, [p.etiqueta || '']), h('h3', '', {}, [p.nombre]), h('p', '', {}, [p.descripcion || '']),
         p.detalles ? h('ul', 'detalles', {}, p.detalles.map(d => h('li', '', {}, [d]))) : null]),
-      h('div', 'links', {}, p.enlaces.map(l =>
+      h('nav', 'links', { 'aria-label': 'Enlaces de ' + p.nombre }, p.enlaces.map(l =>
         h('a', ('link ' + (l.tipo || '')).trim(), { href: l.url, ...ext(l.url) },
-          [h('span', '', {}, [l.texto, l.detalle ? h('small', '', {}, [l.detalle]) : null])])))
+          [h('span', '', {}, [l.texto, l.detalle ? ' ' : null, l.detalle ? h('small', '', {}, [l.detalle]) : null])])))
     ]);
   (CONFIG.proyectos || []).forEach(p => document.getElementById('lista-proyectos').append(card(p)));
   (CONFIG.juegos || []).forEach(p => document.getElementById('lista-juegos').append(card(p)));
 
   const $redes = document.getElementById('lista-redes');
   CONFIG.redes.forEach(r => $redes.append(
-    h('a', 'panel card net', { href: r.url, ...ext(r.url) }, [h('span', 'tag', {}, [r.nombre]), h('strong', '', {}, [r.texto])])));
+    h('a', 'panel card net', { href: r.url, ...ext(r.url) }, [h('span', 'tag', {}, [r.nombre]), ' ', h('strong', '', {}, [r.texto])])));
 
   if (CONFIG.avisoLegal) document.getElementById('pie').prepend(h('a', '', { href: CONFIG.avisoLegal }, ['Aviso legal']));
 
